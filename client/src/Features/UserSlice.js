@@ -6,7 +6,7 @@ import * as ENV from "../Config";
 //const initialState = { value: [] }; //list of user is an object with empty array as initial value
 const initialState = {
   value: UsersData,
-  UserName: "Rawan",
+  UserName: "Rawan2",
   user: {},
   isLoading: false,
   isSuccess: false,
